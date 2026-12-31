@@ -1,0 +1,10 @@
+displayName: "Quikschema"
+name: "quikschema"
+author: "You"
+main: "quikschema.Quikschema"
+description: "Bind keys and key combos to your schematics. Open with Alt + Q."
+version: 1.0.0
+minGameVersion: 160
+java: true
+# client-side only: not required by servers, adds no content
+hidden: true
